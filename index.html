@@ -17,8 +17,7 @@
     .club-desk {
       position: absolute;
       bottom: 80px;
-      left: 50%;
-      transform: translateX(-50%);
+      left: 250px;
       padding: 16px 28px;
       background: #ffb7d5;
       color: #3a1d2b;
@@ -32,8 +31,8 @@
 </head>
 <body>
   <!-- Optional interactive element (tagged with data-shimeji-catch so Dokis can pick it up & throw it!) -->
-  <div class="club-desk" data-shimeji-catch="true">testing element (you can make them pick this up)</div>
-
+  <div class="club-desk" >testing element (you can make them pick this up)</div>
+  <!-- data-shimeji-catch="true" -->
   <script src="content-script.430647cf.js"></script>
   <script>
     async function loadDokiIntoOriginalEngine(folder) {
@@ -97,6 +96,8 @@
       await loadDokiIntoOriginalEngine('monika');
       await loadDokiIntoOriginalEngine('natsuki');
       await loadDokiIntoOriginalEngine('yuri');
+      //await loadDokiIntoOriginalEngine('gojo');
+      //await loadDokiIntoOriginalEngine('jotaro-kujo');
     })();
   </script>
 </body>
