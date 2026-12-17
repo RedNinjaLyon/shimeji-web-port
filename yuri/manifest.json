@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 2,
+  "id": "shm-c309191c26ca712c",
+  "slug": "yuri",
+  "name": "Yuri",
+  "category": "games",
+  "status": "ready",
+  "tickMs": 40,
+  "character": "character.json",
+  "controls": {
+    "idle": "Stand",
+    "walk": "Walk",
+    "run": "Run",
+    "jump": "Jumping",
+    "climb": "ClimbWall",
+    "fall": "Fall",
+    "drag": "Dragged",
+    "sit": "Sit"
+  },
+  "manual": [
+    {
+      "id": "pose-1",
+      "action": "Stand",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-2",
+      "action": "Walk",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-3",
+      "action": "Run",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-4",
+      "action": "Dash",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-5",
+      "action": "Sit",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-6",
+      "action": "SitAndLookUp",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-7",
+      "action": "SitAndLookAtMouse",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-8",
+      "action": "HappyJumpAction",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-9",
+      "action": "SitWithLegsUp",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-10",
+      "action": "SitWithLegsDown",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-11",
+      "action": "SitAndDangleLegs",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-12",
+      "action": "Sprawl",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-13",
+      "action": "Creep",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-14",
+      "action": "GrabCeiling",
+      "border": "Ceiling"
+    },
+    {
+      "id": "pose-15",
+      "action": "ClimbCeiling",
+      "border": "Ceiling"
+    },
+    {
+      "id": "pose-16",
+      "action": "GrabWall",
+      "border": "Wall"
+    },
+    {
+      "id": "pose-17",
+      "action": "ClimbWall",
+      "border": "Wall"
+    },
+    {
+      "id": "pose-18",
+      "action": "FallWithIe",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-19",
+      "action": "WalkWithIe",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-20",
+      "action": "RunWithIe",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-21",
+      "action": "ThrowIe",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-22",
+      "action": "Jumping",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-23",
+      "action": "Falling",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-24",
+      "action": "Bouncing",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-25",
+      "action": "Tripping",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-26",
+      "action": "Pinched",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-27",
+      "action": "Resisting",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-28",
+      "action": "PullUpShimeji1",
+      "border": "Floor"
+    },
+    {
+      "id": "pose-29",
+      "action": "PullUpShimeji2",
+      "border": "Floor"
+    }
+  ],
+  "preview": "images/e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575.png",
+  "images": [
+    {
+      "path": "images/39c52507159b9e5f9e3de058f1b5a434d2c917ea62f60d27d382ce18f9a07d50.png",
+      "sha256": "39c52507159b9e5f9e3de058f1b5a434d2c917ea62f60d27d382ce18f9a07d50",
+      "bytes": 22044,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/0abd1d8535844e84d728ffd35cb4534d33463fad5fb2cb2254ede01d54cf7243.png",
+      "sha256": "0abd1d8535844e84d728ffd35cb4534d33463fad5fb2cb2254ede01d54cf7243",
+      "bytes": 23220,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/7d141c8d659d88f613ed80d8d238269500a2d45c51812e54a66216bccf33869f.png",
+      "sha256": "7d141c8d659d88f613ed80d8d238269500a2d45c51812e54a66216bccf33869f",
+      "bytes": 24556,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/e8b60a0f3ce3f50230182948d04eed9da1ce3535bc0b746ade62d4820f98a442.png",
+      "sha256": "e8b60a0f3ce3f50230182948d04eed9da1ce3535bc0b746ade62d4820f98a442",
+      "bytes": 11439,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/153bf6c7524e0f9a36e4cf281a21a5a0e0a47a7dbc54e1c42aa65f79e455e841.png",
+      "sha256": "153bf6c7524e0f9a36e4cf281a21a5a0e0a47a7dbc54e1c42aa65f79e455e841",
+      "bytes": 11707,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/1675563b6c6f9cfba9448223fea26bc3e34d14abad56f2ff40e4231c2cc6d2db.png",
+      "sha256": "1675563b6c6f9cfba9448223fea26bc3e34d14abad56f2ff40e4231c2cc6d2db",
+      "bytes": 23281,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/8f934fe9082abba9193355b1d7064f419debce676d1c9998f87bb2d44e678f77.png",
+      "sha256": "8f934fe9082abba9193355b1d7064f419debce676d1c9998f87bb2d44e678f77",
+      "bytes": 23585,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/ab79cf5f7727e31fb5a67ef85c315eb00c02d16ceb3955d5199ef20f224273ec.png",
+      "sha256": "ab79cf5f7727e31fb5a67ef85c315eb00c02d16ceb3955d5199ef20f224273ec",
+      "bytes": 22558,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/0bcf101d80cfa36e29166782428424bd933cf66374ae9ac5c0d94408f7de831a.png",
+      "sha256": "0bcf101d80cfa36e29166782428424bd933cf66374ae9ac5c0d94408f7de831a",
+      "bytes": 21627,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/88c5f2ff5633a076bccb94fb19636d4c47f2aec8b02111e766d5310a405971de.png",
+      "sha256": "88c5f2ff5633a076bccb94fb19636d4c47f2aec8b02111e766d5310a405971de",
+      "bytes": 22178,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/52ee6dc9a1f02336fe677c0efa20632dc156f25f5912281ef3ee5d72834d6c50.png",
+      "sha256": "52ee6dc9a1f02336fe677c0efa20632dc156f25f5912281ef3ee5d72834d6c50",
+      "bytes": 22207,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/daa43d2cb9a8baf12d7ba2c43c85b026fc1e849ae4a4f75652ed0fb4c6818aa9.png",
+      "sha256": "daa43d2cb9a8baf12d7ba2c43c85b026fc1e849ae4a4f75652ed0fb4c6818aa9",
+      "bytes": 22071,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/4c3d9a55e16cfcf7315a7d1f07c65e21882fb55a13bc297d9cdf16a1e1e99bb3.png",
+      "sha256": "4c3d9a55e16cfcf7315a7d1f07c65e21882fb55a13bc297d9cdf16a1e1e99bb3",
+      "bytes": 29761,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575.png",
+      "sha256": "e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575",
+      "bytes": 17379,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/a2fa3e4e7a2beb3a87150ff24e9648b5af1bbed3b659fab41e5146c8ad17ad6a.png",
+      "sha256": "a2fa3e4e7a2beb3a87150ff24e9648b5af1bbed3b659fab41e5146c8ad17ad6a",
+      "bytes": 17380,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "images/bce10be37299eef91a43e1871bff87fafc476282136a7028602865d8a6663654.png",
+      "sha256": "bce10be37299eef91a43e1871bff87fafc476282136a7028602865d8a6663654",
+      "bytes": 17380,
+      "width": 128,
+      "height": 128
+    }
+  ],
+  "actions": "config/actions.json",
+  "behaviors": "config/behaviors.json",
+  "counts": {
+    "frames": 111,
+    "actions": 285,
+    "behaviors": 54,
+    "animations": 37,
+    "images": 16,
+    "originalImages": 17
+  },
+  "limitations": [
+    "Native window actions have no target unless a browser platform is explicitly supplied."
+  ],
+  "notices": [
+    "notices/054c7f1311723dc4d454d03dd77c5a6fdac730e05397f7c8358f8debf112ab08.txt",
+    "notices/2d29f15b2baf013c0dfe1fd34c199f0cbc3015bea0724d38660866c2fce6bb76.txt",
+    "notices/c6c5b43a63c2446746331893c64d66b68ded0cc39a1dc9a9fda4a2cd8ae1529a.txt"
+  ],
+  "legacyFolder": "classic/img/yuri",
+  "legacyFormat": "shimeji-ee",
+  "files": [
+    {
+      "path": "character.json",
+      "bytes": 49742,
+      "sha256": "ba912fab10c80930d433087ee6772f46f1be9d04d50880eaea5e3d6438b60f4c"
+    },
+    {
+      "path": "classic/img/yuri/air.png",
+      "bytes": 22044,
+      "sha256": "39c52507159b9e5f9e3de058f1b5a434d2c917ea62f60d27d382ce18f9a07d50"
+    },
+    {
+      "path": "classic/img/yuri/air_swing_l.png",
+      "bytes": 23220,
+      "sha256": "0abd1d8535844e84d728ffd35cb4534d33463fad5fb2cb2254ede01d54cf7243"
+    },
+    {
+      "path": "classic/img/yuri/air_swing_r.png",
+      "bytes": 24556,
+      "sha256": "7d141c8d659d88f613ed80d8d238269500a2d45c51812e54a66216bccf33869f"
+    },
+    {
+      "path": "classic/img/yuri/climb.png",
+      "bytes": 11439,
+      "sha256": "e8b60a0f3ce3f50230182948d04eed9da1ce3535bc0b746ade62d4820f98a442"
+    },
+    {
+      "path": "classic/img/yuri/climb_top.png",
+      "bytes": 11707,
+      "sha256": "153bf6c7524e0f9a36e4cf281a21a5a0e0a47a7dbc54e1c42aa65f79e455e841"
+    },
+    {
+      "path": "classic/img/yuri/clone_1.png",
+      "bytes": 23281,
+      "sha256": "1675563b6c6f9cfba9448223fea26bc3e34d14abad56f2ff40e4231c2cc6d2db"
+    },
+    {
+      "path": "classic/img/yuri/clone_2.png",
+      "bytes": 23585,
+      "sha256": "8f934fe9082abba9193355b1d7064f419debce676d1c9998f87bb2d44e678f77"
+    },
+    {
+      "path": "classic/img/yuri/clone_3.png",
+      "bytes": 22558,
+      "sha256": "ab79cf5f7727e31fb5a67ef85c315eb00c02d16ceb3955d5199ef20f224273ec"
+    },
+    {
+      "path": "classic/img/yuri/clone_4.png",
+      "bytes": 21627,
+      "sha256": "0bcf101d80cfa36e29166782428424bd933cf66374ae9ac5c0d94408f7de831a"
+    },
+    {
+      "path": "classic/img/yuri/conf/actions.xml",
+      "bytes": 36439,
+      "sha256": "273861e6a6d8129131ae159a4af9c944f5f65fc8e1c097f8000ce8e7a9d09902"
+    },
+    {
+      "path": "classic/img/yuri/conf/behaviors.xml",
+      "bytes": 8484,
+      "sha256": "ce6d280a6bdac162fec3415b4ecad6198fa8a5131835e91ee026912189d35939"
+    },
+    {
+      "path": "classic/img/yuri/jump_1.png",
+      "bytes": 22044,
+      "sha256": "39c52507159b9e5f9e3de058f1b5a434d2c917ea62f60d27d382ce18f9a07d50"
+    },
+    {
+      "path": "classic/img/yuri/jump_2.png",
+      "bytes": 22178,
+      "sha256": "88c5f2ff5633a076bccb94fb19636d4c47f2aec8b02111e766d5310a405971de"
+    },
+    {
+      "path": "classic/img/yuri/jump_3.png",
+      "bytes": 22207,
+      "sha256": "52ee6dc9a1f02336fe677c0efa20632dc156f25f5912281ef3ee5d72834d6c50"
+    },
+    {
+      "path": "classic/img/yuri/shime1.png",
+      "bytes": 22071,
+      "sha256": "daa43d2cb9a8baf12d7ba2c43c85b026fc1e849ae4a4f75652ed0fb4c6818aa9"
+    },
+    {
+      "path": "classic/img/yuri/snug.png",
+      "bytes": 29761,
+      "sha256": "4c3d9a55e16cfcf7315a7d1f07c65e21882fb55a13bc297d9cdf16a1e1e99bb3"
+    },
+    {
+      "path": "classic/img/yuri/stand.png",
+      "bytes": 17379,
+      "sha256": "e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575"
+    },
+    {
+      "path": "classic/img/yuri/stand_walk1.png",
+      "bytes": 17380,
+      "sha256": "a2fa3e4e7a2beb3a87150ff24e9648b5af1bbed3b659fab41e5146c8ad17ad6a"
+    },
+    {
+      "path": "classic/img/yuri/stand_walk2.png",
+      "bytes": 17380,
+      "sha256": "bce10be37299eef91a43e1871bff87fafc476282136a7028602865d8a6663654"
+    },
+    {
+      "path": "config/actions.json",
+      "bytes": 34735,
+      "sha256": "4f0781360a942c29114ab19bcca42f78451209a2225ba4069a81e2fe334f33be"
+    },
+    {
+      "path": "config/behaviors.json",
+      "bytes": 12692,
+      "sha256": "ef0b10430e5f260a951df8336e29bfe9184783b5593762c3247657f049eb7a1a"
+    },
+    {
+      "path": "images/0abd1d8535844e84d728ffd35cb4534d33463fad5fb2cb2254ede01d54cf7243.png",
+      "bytes": 23220,
+      "sha256": "0abd1d8535844e84d728ffd35cb4534d33463fad5fb2cb2254ede01d54cf7243"
+    },
+    {
+      "path": "images/0bcf101d80cfa36e29166782428424bd933cf66374ae9ac5c0d94408f7de831a.png",
+      "bytes": 21627,
+      "sha256": "0bcf101d80cfa36e29166782428424bd933cf66374ae9ac5c0d94408f7de831a"
+    },
+    {
+      "path": "images/153bf6c7524e0f9a36e4cf281a21a5a0e0a47a7dbc54e1c42aa65f79e455e841.png",
+      "bytes": 11707,
+      "sha256": "153bf6c7524e0f9a36e4cf281a21a5a0e0a47a7dbc54e1c42aa65f79e455e841"
+    },
+    {
+      "path": "images/1675563b6c6f9cfba9448223fea26bc3e34d14abad56f2ff40e4231c2cc6d2db.png",
+      "bytes": 23281,
+      "sha256": "1675563b6c6f9cfba9448223fea26bc3e34d14abad56f2ff40e4231c2cc6d2db"
+    },
+    {
+      "path": "images/39c52507159b9e5f9e3de058f1b5a434d2c917ea62f60d27d382ce18f9a07d50.png",
+      "bytes": 22044,
+      "sha256": "39c52507159b9e5f9e3de058f1b5a434d2c917ea62f60d27d382ce18f9a07d50"
+    },
+    {
+      "path": "images/4c3d9a55e16cfcf7315a7d1f07c65e21882fb55a13bc297d9cdf16a1e1e99bb3.png",
+      "bytes": 29761,
+      "sha256": "4c3d9a55e16cfcf7315a7d1f07c65e21882fb55a13bc297d9cdf16a1e1e99bb3"
+    },
+    {
+      "path": "images/52ee6dc9a1f02336fe677c0efa20632dc156f25f5912281ef3ee5d72834d6c50.png",
+      "bytes": 22207,
+      "sha256": "52ee6dc9a1f02336fe677c0efa20632dc156f25f5912281ef3ee5d72834d6c50"
+    },
+    {
+      "path": "images/7d141c8d659d88f613ed80d8d238269500a2d45c51812e54a66216bccf33869f.png",
+      "bytes": 24556,
+      "sha256": "7d141c8d659d88f613ed80d8d238269500a2d45c51812e54a66216bccf33869f"
+    },
+    {
+      "path": "images/88c5f2ff5633a076bccb94fb19636d4c47f2aec8b02111e766d5310a405971de.png",
+      "bytes": 22178,
+      "sha256": "88c5f2ff5633a076bccb94fb19636d4c47f2aec8b02111e766d5310a405971de"
+    },
+    {
+      "path": "images/8f934fe9082abba9193355b1d7064f419debce676d1c9998f87bb2d44e678f77.png",
+      "bytes": 23585,
+      "sha256": "8f934fe9082abba9193355b1d7064f419debce676d1c9998f87bb2d44e678f77"
+    },
+    {
+      "path": "images/a2fa3e4e7a2beb3a87150ff24e9648b5af1bbed3b659fab41e5146c8ad17ad6a.png",
+      "bytes": 17380,
+      "sha256": "a2fa3e4e7a2beb3a87150ff24e9648b5af1bbed3b659fab41e5146c8ad17ad6a"
+    },
+    {
+      "path": "images/ab79cf5f7727e31fb5a67ef85c315eb00c02d16ceb3955d5199ef20f224273ec.png",
+      "bytes": 22558,
+      "sha256": "ab79cf5f7727e31fb5a67ef85c315eb00c02d16ceb3955d5199ef20f224273ec"
+    },
+    {
+      "path": "images/bce10be37299eef91a43e1871bff87fafc476282136a7028602865d8a6663654.png",
+      "bytes": 17380,
+      "sha256": "bce10be37299eef91a43e1871bff87fafc476282136a7028602865d8a6663654"
+    },
+    {
+      "path": "images/daa43d2cb9a8baf12d7ba2c43c85b026fc1e849ae4a4f75652ed0fb4c6818aa9.png",
+      "bytes": 22071,
+      "sha256": "daa43d2cb9a8baf12d7ba2c43c85b026fc1e849ae4a4f75652ed0fb4c6818aa9"
+    },
+    {
+      "path": "images/e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575.png",
+      "bytes": 17379,
+      "sha256": "e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575"
+    },
+    {
+      "path": "images/e8b60a0f3ce3f50230182948d04eed9da1ce3535bc0b746ade62d4820f98a442.png",
+      "bytes": 11439,
+      "sha256": "e8b60a0f3ce3f50230182948d04eed9da1ce3535bc0b746ade62d4820f98a442"
+    },
+    {
+      "path": "notices/054c7f1311723dc4d454d03dd77c5a6fdac730e05397f7c8358f8debf112ab08.txt",
+      "bytes": 10233,
+      "sha256": "054c7f1311723dc4d454d03dd77c5a6fdac730e05397f7c8358f8debf112ab08"
+    },
+    {
+      "path": "notices/2d29f15b2baf013c0dfe1fd34c199f0cbc3015bea0724d38660866c2fce6bb76.txt",
+      "bytes": 1630,
+      "sha256": "2d29f15b2baf013c0dfe1fd34c199f0cbc3015bea0724d38660866c2fce6bb76"
+    },
+    {
+      "path": "notices/c6c5b43a63c2446746331893c64d66b68ded0cc39a1dc9a9fda4a2cd8ae1529a.txt",
+      "bytes": 7222,
+      "sha256": "c6c5b43a63c2446746331893c64d66b68ded0cc39a1dc9a9fda4a2cd8ae1529a"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 17379,
+      "sha256": "e3f00f5c41561b2f3ede849daea53f4c8f4362ad04c9291f31bf8b6e50634575"
+    }
+  ],
+  "provenance": {
+    "source": "https://shimeji.org/u/0fxxyxhc",
+    "credit": "childish-n",
+    "license": "Distribution on Shimejis.org authorized by the project owner."
+  }
+}
