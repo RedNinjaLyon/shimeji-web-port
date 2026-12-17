@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Shimeji Web Port</title>
+  <link rel="stylesheet" href="content-script.d43d51f5.css">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #1a161d;
+    }
+    /* Optional: A little box they can climb on or pick up & throw! */
+    .club-desk {
+      position: absolute;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 16px 28px;
+      background: #ffb7d5;
+      color: #3a1d2b;
+      border: 3px solid #fff;
+      border-radius: 12px;
+      font-family: "Balsamiq Sans", sans-serif;
+      font-weight: 700;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Optional interactive element (tagged with data-shimeji-catch so Dokis can pick it up & throw it!) -->
+  <div class="club-desk" data-shimeji-catch="true">testing element (you can make them pick this up)</div>
+
+  <script src="content-script.430647cf.js"></script>
+  <script>
+    async function loadDokiIntoOriginalEngine(folder) {
+      const basePath = `./${folder}/`;
+      const [manifest, graph] = await Promise.all([
+        fetch(basePath + 'manifest.json').then(r => r.json()),
+        fetch(basePath + 'character.json').then(r => r.json())
+      ]);
+
+      // 1. Load all unique PNGs for this Doki
+      const uniquePaths = [...new Set(manifest.images.map(img => img.path))];
+      const loadedImages = await Promise.all(uniquePaths.map(path => new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => resolve({ path, img, width: img.naturalWidth || 128, height: img.naturalHeight || 128 });
+        img.onerror = reject;
+        img.src = basePath + path;
+      })));
+
+      // 2. Stitch them onto a single spritesheet canvas
+      const sheet = document.createElement('canvas');
+      sheet.width = loadedImages.reduce((sum, item) => sum + item.width, 0);
+      sheet.height = Math.max(...loadedImages.map(item => item.height));
+      const ctx = sheet.getContext('2d');
+
+      const coordsByPath = {};
+      let currentX = 0;
+      for (const item of loadedImages) {
+        ctx.drawImage(item.img, currentX, 0);
+        coordsByPath[item.path] = { x: currentX, y: 0, width: item.width, height: item.height };
+        currentX += item.width;
+      }
+
+      // 3. Map character.json's sprite names (lowercased) to spritesheet coordinates
+      const sprites = {};
+      for (const [spriteName, info] of Object.entries(graph.sprites || {})) {
+        const rect = coordsByPath[info.url];
+        if (rect) sprites[spriteName.toLowerCase()] = rect;
+      }
+
+      // 4. Register the character spec and spawn her!
+      const specId = manifest.id || folder;
+      window.shimejiEngine.addCharacterSpec({
+        id: specId,
+        name: manifest.name,
+        spritesheet: sheet.toDataURL('image/png'),
+        sprites: sprites,
+        actions: graph.actions,
+        behaviors: graph.behaviors
+      });
+
+      window.shimejiEngine.spawnShimeji({
+        specId: specId,
+        x: window.innerWidth * (0.2 + Math.random() * 0.6),
+        y: 100
+      });
+    }
+
+    // Spawn all 4 Dokis in the original Shimeji engine!
+    (async () => {
+      await loadDokiIntoOriginalEngine('sayori');
+      await loadDokiIntoOriginalEngine('monika');
+      await loadDokiIntoOriginalEngine('natsuki');
+      await loadDokiIntoOriginalEngine('yuri');
+    })();
+  </script>
+</body>
+</html>
